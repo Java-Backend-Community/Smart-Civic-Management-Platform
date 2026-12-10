@@ -667,6 +667,14 @@ git checkout -b feat/your-feature
 
 ---
 
+## AI Usage
+
+- ChatGPT: Used for debugging, understanding errors,
+  code suggestions, and README documentation.
+- All submitted code was reviewed and tested by me.
+
+---
+
 ## License
 
 No license has been specified yet. Add a license file before distributing or accepting external contributions.
